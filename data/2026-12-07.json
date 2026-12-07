@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "date": "2026-12-07",
- "built_at": "2026-12-07T11:56:32+00:00",
- "built_by": "tools/rebuild.py, GitHub Actions run 354",
- "built_at_et": "6:56 AM",
+ "built_at": "2026-12-07T15:07:00+00:00",
+ "built_by": "tools/rebuild.py, GitHub Actions run 355",
+ "built_at_et": "10:07 AM",
  "status": "partial",
  "status_notes": [
   "numbers carried forward (--no-fetch)"
@@ -29254,12 +29254,12 @@
      null
     ],
     [
-     "Qwen3.5 9B",
+     "gpt-oss-120b",
      29.3,
      null
     ],
     [
-     "gpt-oss-120b",
+     "Qwen3.5 9B",
      29.3,
      null
     ],
@@ -29706,14 +29706,14 @@
     ]
    ],
    "missing": [
-    "GPT-5.6 Luna",
-    "Claude Fable 5.1",
-    "Claude Fable 5",
-    "GPT-6 Astra",
+    "GPT-5.6 Sol",
+    "GPT-5.6 Terra",
     "Grok 4.6",
     "Claude Opus 5",
-    "GPT-5.6 Sol",
-    "GPT-5.6 Terra"
+    "GPT-5.6 Luna",
+    "Claude Fable 5",
+    "GPT-6 Astra",
+    "Claude Fable 5.1"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -30108,22 +30108,22 @@
      null
     ],
     [
-     "Ming-Image-0.1-Design",
-     59.7,
-     null
-    ],
-    [
      "FLUX.2 [dev]",
      59.7,
      null
     ],
     [
-     "Luma UNI 1",
-     59.2,
+     "Ming-Image-0.1-Design",
+     59.7,
      null
     ],
     [
      "FLUX.2 [dev] Turbo",
+     59.2,
+     null
+    ],
+    [
+     "Luma UNI 1",
      59.2,
      null
     ],
@@ -30133,12 +30133,12 @@
      null
     ],
     [
-     "P-Image-Ideogram (Very High)",
+     "P-Image-Ideogram (High)",
      58.8,
      null
     ],
     [
-     "P-Image-Ideogram (High)",
+     "P-Image-Ideogram (Very High)",
      58.8,
      null
     ],
@@ -30148,12 +30148,12 @@
      null
     ],
     [
-     "Wan 2.7",
+     "Qwen Image 2.0 (2026-03-03)",
      58.0,
      null
     ],
     [
-     "Qwen Image 2.0 (2026-03-03)",
+     "Wan 2.7",
      58.0,
      null
     ],
@@ -30183,12 +30183,12 @@
      null
     ],
     [
-     "HunyuanImage 3.0 Instruct",
+     "Wan 2.7 Pro",
      57.1,
      null
     ],
     [
-     "Wan 2.7 Pro",
+     "HunyuanImage 3.0 Instruct",
      57.1,
      null
     ],
@@ -30218,12 +30218,12 @@
      null
     ],
     [
-     "P-Image-Ideogram (Low)",
+     "Ideogram 4.0 Fast",
      54.2,
      null
     ],
     [
-     "Ideogram 4.0 Fast",
+     "P-Image-Ideogram (Low)",
      54.2,
      null
     ],
@@ -30468,12 +30468,12 @@
      null
     ],
     [
-     "Wan 3.0",
+     "FLUX 3 Max",
      97.7,
      null
     ],
     [
-     "FLUX 3 Max",
+     "Wan 3.0",
      97.7,
      null
     ],
@@ -30578,12 +30578,12 @@
      null
     ],
     [
-     "PixVerse V6",
+     "Kling 3.0 Omni 1080p (Pro)",
      54.8,
      null
     ],
     [
-     "Kling 3.0 Omni 1080p (Pro)",
+     "PixVerse V6",
      54.8,
      null
     ],
@@ -30699,13 +30699,13 @@
     ]
    ],
    "missing": [
+    "GPT-5.6 Sol",
     "Grok 4.6",
-    "GPT-5.6 Luna",
     "Claude Opus 5",
-    "Claude Fable 5.1",
+    "GPT-5.6 Luna",
     "Claude Fable 5",
     "GPT-6 Astra",
-    "GPT-5.6 Sol",
+    "Claude Fable 5.1",
     "GPT-5.6 Terra"
    ],
    "confidence": "Clear lead",
@@ -30845,13 +30845,13 @@
     ]
    ],
    "missing": [
+    "GPT-5.6 Sol",
     "Grok 4.6",
-    "GPT-5.6 Luna",
     "Claude Opus 5",
-    "Claude Fable 5.1",
+    "GPT-5.6 Luna",
     "Claude Fable 5",
     "GPT-6 Astra",
-    "GPT-5.6 Sol",
+    "Claude Fable 5.1",
     "GPT-5.6 Terra"
    ],
    "confidence": "Clear lead",
@@ -31146,14 +31146,14 @@
     ]
    ],
    "missing": [
-    "GPT-5.6 Luna",
-    "Claude Fable 5.1",
-    "Claude Fable 5",
-    "GPT-6 Astra",
+    "GPT-5.6 Sol",
+    "GPT-5.6 Terra",
     "Grok 4.6",
     "Claude Opus 5",
-    "GPT-5.6 Sol",
-    "GPT-5.6 Terra"
+    "GPT-5.6 Luna",
+    "Claude Fable 5",
+    "GPT-6 Astra",
+    "Claude Fable 5.1"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -31635,6 +31635,15 @@
    "items": "7",
    "pr": "353",
    "notes": "terminal carried forward; scicode carried forward; tau carried forward; lcr carried forward; gap: c"
+  },
+  {
+   "agent": "Daily rebuild",
+   "date": "2026-12-07",
+   "time": "06:56",
+   "status": "partial",
+   "items": "0",
+   "pr": "354",
+   "notes": "numbers carried forward (--no-fetch)"
   },
   {
    "agent": "Benchmark Scout",
