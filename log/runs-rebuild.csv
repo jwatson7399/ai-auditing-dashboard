@@ -347,3 +347,4 @@ date,time_et,agent,status,items,pr,notes
 2026-12-07,10:20,rebuild,partial,0,356,numbers carried forward (--no-fetch)
 2026-12-07,10:44,rebuild,partial,0,357,numbers carried forward (--no-fetch)
 2026-12-07,11:10,rebuild,partial,0,358,numbers carried forward (--no-fetch)
+2026-12-07,20:54,rebuild,partial,7,359,terminal carried forward; scicode carried forward; tau carried forward; lcr carried forward; gap: c
