@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "date": "2026-12-09",
- "built_at": "2026-12-09T15:10:11+00:00",
- "built_by": "tools/rebuild.py, GitHub Actions run 361",
- "built_at_et": "10:10 AM",
+ "built_at": "2026-12-09T15:21:57+00:00",
+ "built_by": "tools/rebuild.py, GitHub Actions run 362",
+ "built_at_et": "10:21 AM",
  "status": "partial",
  "status_notes": [
   "numbers carried forward (--no-fetch)"
@@ -28923,14 +28923,14 @@
      null
     ],
     [
-     "GPT-5.6 Terra",
-     74.8,
-     "chatgpt"
-    ],
-    [
      "Kimi K3",
      74.8,
      null
+    ],
+    [
+     "GPT-5.6 Terra",
+     74.8,
+     "chatgpt"
     ],
     [
      "Qwen3.8 Max",
@@ -29791,12 +29791,12 @@
    ],
    "missing": [
     "GPT-5.6 Luna",
-    "GPT-6 Astra",
-    "Claude Opus 5",
-    "Grok 4.6",
-    "Claude Fable 5.1",
-    "GPT-5.6 Sol",
     "GPT-5.6 Terra",
+    "Claude Opus 5",
+    "GPT-5.6 Sol",
+    "Grok 4.6",
+    "GPT-6 Astra",
+    "Claude Fable 5.1",
     "Claude Fable 5"
    ],
    "confidence": "Clear lead",
@@ -29957,12 +29957,12 @@
      null
     ],
     [
-     "Grok Imagine Image 2.0",
+     "MAI-Image-2.6",
      85.0,
      null
     ],
     [
-     "MAI-Image-2.6",
+     "Grok Imagine Image 2.0",
      85.0,
      null
     ],
@@ -29992,14 +29992,14 @@
      null
     ],
     [
-     "MAI-Image-2.6-Flash",
-     78.3,
-     null
-    ],
-    [
      "GPT Image 1.5",
      78.3,
      "chatgpt"
+    ],
+    [
+     "MAI-Image-2.6-Flash",
+     78.3,
+     null
     ],
     [
      "MAI-Image-2.5",
@@ -30112,18 +30112,13 @@
      null
     ],
     [
-     "FLUX.2 [flex]",
-     63.4,
-     null
-    ],
-    [
      "Recraft V4.1 Utility",
      63.4,
      null
     ],
     [
-     "Qwen-Image-2.1-Turbo",
-     63.2,
+     "FLUX.2 [flex]",
+     63.4,
      null
     ],
     [
@@ -30132,13 +30127,13 @@
      null
     ],
     [
-     "grok-imagine-image",
-     62.9,
+     "Qwen-Image-2.1-Turbo",
+     63.2,
      null
     ],
     [
-     "FLUX.2 [max]",
-     62.6,
+     "grok-imagine-image",
+     62.9,
      null
     ],
     [
@@ -30152,8 +30147,8 @@
      null
     ],
     [
-     "Krea 2 Medium Turbo",
-     62.3,
+     "FLUX.2 [max]",
+     62.6,
      null
     ],
     [
@@ -30163,6 +30158,11 @@
     ],
     [
      "Seedream 5.0 Lite",
+     62.3,
+     null
+    ],
+    [
+     "Krea 2 Medium Turbo",
      62.3,
      null
     ],
@@ -30207,12 +30207,12 @@
      null
     ],
     [
-     "Luma UNI 1",
+     "Cosmos3-Super-Text2Image (agentic)",
      59.0,
      null
     ],
     [
-     "Cosmos3-Super-Text2Image (agentic)",
+     "Luma UNI 1",
      59.0,
      null
     ],
@@ -30352,22 +30352,22 @@
      null
     ],
     [
-     "Kling Image 3.0 Omni",
-     48.2,
-     null
-    ],
-    [
      "FLUX.1 Kontext [pro]",
      48.2,
      null
     ],
     [
-     "P-Image-Ideogram (Very Low)",
-     46.4,
+     "Kling Image 3.0 Omni",
+     48.2,
      null
     ],
     [
      "ERNIE Image Turbo",
+     46.4,
+     null
+    ],
+    [
+     "P-Image-Ideogram (Very Low)",
      46.4,
      null
     ],
@@ -30783,13 +30783,13 @@
     ]
    ],
    "missing": [
+    "Grok 4.6",
     "GPT-5.6 Luna",
-    "GPT-5.6 Sol",
     "GPT-5.6 Terra",
     "GPT-6 Astra",
-    "Claude Opus 5",
-    "Grok 4.6",
     "Claude Fable 5.1",
+    "Claude Opus 5",
+    "GPT-5.6 Sol",
     "Claude Fable 5"
    ],
    "confidence": "Clear lead",
@@ -30929,13 +30929,13 @@
     ]
    ],
    "missing": [
+    "Grok 4.6",
     "GPT-5.6 Luna",
-    "GPT-5.6 Sol",
     "GPT-5.6 Terra",
     "GPT-6 Astra",
-    "Claude Opus 5",
-    "Grok 4.6",
     "Claude Fable 5.1",
+    "Claude Opus 5",
+    "GPT-5.6 Sol",
     "Claude Fable 5"
    ],
    "confidence": "Clear lead",
@@ -31226,12 +31226,12 @@
    ],
    "missing": [
     "GPT-5.6 Luna",
-    "GPT-6 Astra",
-    "Claude Opus 5",
-    "Grok 4.6",
-    "Claude Fable 5.1",
-    "GPT-5.6 Sol",
     "GPT-5.6 Terra",
+    "Claude Opus 5",
+    "GPT-5.6 Sol",
+    "Grok 4.6",
+    "GPT-6 Astra",
+    "Claude Fable 5.1",
     "Claude Fable 5"
    ],
    "confidence": "Clear lead",
@@ -31696,6 +31696,15 @@
    "items": "7",
    "pr": "360",
    "notes": "terminal carried forward; scicode carried forward; tau carried forward; lcr carried forward; gap: c"
+  },
+  {
+   "agent": "Daily rebuild",
+   "date": "2026-12-09",
+   "time": "10:10",
+   "status": "partial",
+   "items": "0",
+   "pr": "361",
+   "notes": "numbers carried forward (--no-fetch)"
   },
   {
    "agent": "Benchmark Scout",
