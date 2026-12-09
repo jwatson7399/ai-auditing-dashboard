@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "date": "2026-12-09",
- "built_at": "2026-12-09T15:21:57+00:00",
- "built_by": "tools/rebuild.py, GitHub Actions run 362",
- "built_at_et": "10:21 AM",
+ "built_at": "2026-12-09T15:40:05+00:00",
+ "built_by": "tools/rebuild.py, GitHub Actions run 363",
+ "built_at_et": "10:40 AM",
  "status": "partial",
  "status_notes": [
   "numbers carried forward (--no-fetch)"
@@ -29790,14 +29790,14 @@
     ]
    ],
    "missing": [
-    "GPT-5.6 Luna",
     "GPT-5.6 Terra",
-    "Claude Opus 5",
+    "Claude Fable 5.1",
+    "GPT-5.6 Luna",
+    "GPT-6 Astra",
     "GPT-5.6 Sol",
     "Grok 4.6",
-    "GPT-6 Astra",
-    "Claude Fable 5.1",
-    "Claude Fable 5"
+    "Claude Fable 5",
+    "Claude Opus 5"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -30112,12 +30112,12 @@
      null
     ],
     [
-     "Recraft V4.1 Utility",
+     "FLUX.2 [flex]",
      63.4,
      null
     ],
     [
-     "FLUX.2 [flex]",
+     "Recraft V4.1 Utility",
      63.4,
      null
     ],
@@ -30152,12 +30152,12 @@
      null
     ],
     [
-     "GPT Image 1 (high)",
+     "Seedream 5.0 Lite",
      62.3,
      null
     ],
     [
-     "Seedream 5.0 Lite",
+     "GPT Image 1 (high)",
      62.3,
      null
     ],
@@ -30207,12 +30207,12 @@
      null
     ],
     [
-     "Cosmos3-Super-Text2Image (agentic)",
+     "Luma UNI 1",
      59.0,
      null
     ],
     [
-     "Luma UNI 1",
+     "Cosmos3-Super-Text2Image (agentic)",
      59.0,
      null
     ],
@@ -30447,12 +30447,12 @@
      null
     ],
     [
-     "Phoenix 0.9 Ultra",
+     "FLUX.2 [klein] 4B",
      35.0,
      null
     ],
     [
-     "FLUX.2 [klein] 4B",
+     "Phoenix 0.9 Ultra",
      35.0,
      null
     ],
@@ -30783,14 +30783,14 @@
     ]
    ],
    "missing": [
-    "Grok 4.6",
-    "GPT-5.6 Luna",
-    "GPT-5.6 Terra",
     "GPT-6 Astra",
+    "GPT-5.6 Sol",
+    "Grok 4.6",
+    "Claude Fable 5",
+    "GPT-5.6 Terra",
     "Claude Fable 5.1",
     "Claude Opus 5",
-    "GPT-5.6 Sol",
-    "Claude Fable 5"
+    "GPT-5.6 Luna"
    ],
    "confidence": "Clear lead",
    "evidence": "Tests plus votes",
@@ -30929,14 +30929,14 @@
     ]
    ],
    "missing": [
-    "Grok 4.6",
-    "GPT-5.6 Luna",
-    "GPT-5.6 Terra",
     "GPT-6 Astra",
+    "GPT-5.6 Sol",
+    "Grok 4.6",
+    "Claude Fable 5",
+    "GPT-5.6 Terra",
     "Claude Fable 5.1",
     "Claude Opus 5",
-    "GPT-5.6 Sol",
-    "Claude Fable 5"
+    "GPT-5.6 Luna"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -31225,14 +31225,14 @@
     ]
    ],
    "missing": [
-    "GPT-5.6 Luna",
     "GPT-5.6 Terra",
-    "Claude Opus 5",
+    "Claude Fable 5.1",
+    "GPT-5.6 Luna",
+    "GPT-6 Astra",
     "GPT-5.6 Sol",
     "Grok 4.6",
-    "GPT-6 Astra",
-    "Claude Fable 5.1",
-    "Claude Fable 5"
+    "Claude Fable 5",
+    "Claude Opus 5"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -31704,6 +31704,15 @@
    "status": "partial",
    "items": "0",
    "pr": "361",
+   "notes": "numbers carried forward (--no-fetch)"
+  },
+  {
+   "agent": "Daily rebuild",
+   "date": "2026-12-09",
+   "time": "10:21",
+   "status": "partial",
+   "items": "0",
+   "pr": "362",
    "notes": "numbers carried forward (--no-fetch)"
   },
   {
