@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "date": "2026-12-11",
- "built_at": "2026-12-11T15:10:50+00:00",
- "built_by": "tools/rebuild.py, GitHub Actions run 367",
- "built_at_et": "10:10 AM",
+ "built_at": "2026-12-11T15:28:02+00:00",
+ "built_by": "tools/rebuild.py, GitHub Actions run 368",
+ "built_at_et": "10:28 AM",
  "status": "partial",
  "status_notes": [
   "numbers carried forward (--no-fetch)"
@@ -29099,14 +29099,14 @@
      null
     ],
     [
-     "Kimi K3",
-     74.8,
-     null
-    ],
-    [
      "GPT-5.6 Terra",
      74.8,
      "chatgpt"
+    ],
+    [
+     "Kimi K3",
+     74.8,
+     null
     ],
     [
      "Qwen3.8 Max",
@@ -29519,12 +29519,12 @@
      null
     ],
     [
-     "gpt-oss-120b",
+     "Qwen3.5 9B",
      29.3,
      null
     ],
     [
-     "Qwen3.5 9B",
+     "gpt-oss-120b",
      29.3,
      null
     ],
@@ -29966,14 +29966,14 @@
     ]
    ],
    "missing": [
-    "Claude Opus 5",
     "GPT-5.6 Sol",
-    "Grok 4.6",
-    "GPT-5.6 Luna",
     "GPT-6 Astra",
     "GPT-5.6 Terra",
     "Claude Fable 5",
-    "Claude Fable 5.1"
+    "Grok 4.6",
+    "GPT-5.6 Luna",
+    "Claude Fable 5.1",
+    "Claude Opus 5"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -30088,12 +30088,12 @@
      null
     ],
     [
-     "GPT Image 2.5 Sunburst (max)",
+     "GPT Image 2.6 Flare (max)",
      94.1,
      null
     ],
     [
-     "GPT Image 2.6 Flare (max)",
+     "GPT Image 2.5 Sunburst (max)",
      94.1,
      null
     ],
@@ -30138,12 +30138,12 @@
      null
     ],
     [
-     "MAI-Image-2.6",
+     "Grok Imagine Image 2.0",
      85.0,
      null
     ],
     [
-     "Grok Imagine Image 2.0",
+     "MAI-Image-2.6",
      85.0,
      null
     ],
@@ -30173,14 +30173,14 @@
      null
     ],
     [
-     "MAI-Image-2.6-Flash",
-     78.2,
-     null
-    ],
-    [
      "GPT Image 1.5",
      78.2,
      "chatgpt"
+    ],
+    [
+     "MAI-Image-2.6-Flash",
+     78.2,
+     null
     ],
     [
      "MAI-Image-2.5",
@@ -30188,12 +30188,12 @@
      null
     ],
     [
-     "FLUX 3 Image",
+     "Nano Banana Pro (Gemini 3 Pro Image)",
      77.3,
      null
     ],
     [
-     "Nano Banana Pro (Gemini 3 Pro Image)",
+     "FLUX 3 Image",
      77.3,
      null
     ],
@@ -30258,12 +30258,12 @@
      null
     ],
     [
-     "MAI-Image-2.5-Flash",
+     "Fibo 2.0",
      65.0,
      null
     ],
     [
-     "Fibo 2.0",
+     "MAI-Image-2.5-Flash",
      65.0,
      null
     ],
@@ -30273,12 +30273,12 @@
      null
     ],
     [
-     "Seedream 4.5",
+     "Qwen Image 2.0 Pro (2026-04-22)",
      64.4,
      null
     ],
     [
-     "Qwen Image 2.0 Pro (2026-04-22)",
+     "Seedream 4.5",
      64.4,
      null
     ],
@@ -30323,12 +30323,12 @@
      null
     ],
     [
-     "Recraft V4.1 Utility Pro",
+     "FLUX.2 [max]",
      62.6,
      null
     ],
     [
-     "FLUX.2 [max]",
+     "Recraft V4.1 Utility Pro",
      62.6,
      null
     ],
@@ -30383,12 +30383,12 @@
      null
     ],
     [
-     "FLUX.2 [dev] Turbo",
+     "Luma UNI 1",
      59.2,
      null
     ],
     [
-     "Luma UNI 1",
+     "FLUX.2 [dev] Turbo",
      59.2,
      null
     ],
@@ -30448,17 +30448,17 @@
      null
     ],
     [
-     "Wan 2.7 Pro",
-     57.0,
-     null
-    ],
-    [
      "Ideogram 4.6 (High)",
      57.0,
      null
     ],
     [
      "FLUX.2 [dev] Flash",
+     57.0,
+     null
+    ],
+    [
+     "Wan 2.7 Pro",
      57.0,
      null
     ],
@@ -30543,12 +30543,12 @@
      null
     ],
     [
-     "P-Image-Ideogram (Very Low)",
+     "ERNIE Image Turbo",
      46.5,
      null
     ],
     [
-     "ERNIE Image Turbo",
+     "P-Image-Ideogram (Very Low)",
      46.5,
      null
     ],
@@ -30618,12 +30618,12 @@
      null
     ],
     [
-     "FIBO",
+     "FLUX1.1 [pro] Ultra",
      37.9,
      null
     ],
     [
-     "FLUX1.1 [pro] Ultra",
+     "FIBO",
      37.9,
      null
     ],
@@ -30808,12 +30808,12 @@
      null
     ],
     [
-     "Grok Imagine Video 1.5",
+     "PixVerse V6 Max",
      70.1,
      null
     ],
     [
-     "PixVerse V6 Max",
+     "Grok Imagine Video 1.5",
      70.1,
      null
     ],
@@ -30843,12 +30843,12 @@
      null
     ],
     [
-     "PixVerse V6",
+     "Kling 3.0 Omni 1080p (Pro)",
      54.1,
      null
     ],
     [
-     "Kling 3.0 Omni 1080p (Pro)",
+     "PixVerse V6",
      54.1,
      null
     ],
@@ -30964,14 +30964,14 @@
     ]
    ],
    "missing": [
-    "Claude Opus 5",
-    "GPT-5.6 Sol",
-    "GPT-5.6 Terra",
     "Claude Fable 5",
-    "Grok 4.6",
-    "GPT-5.6 Luna",
+    "GPT-5.6 Sol",
     "GPT-6 Astra",
-    "Claude Fable 5.1"
+    "Grok 4.6",
+    "GPT-5.6 Terra",
+    "GPT-5.6 Luna",
+    "Claude Fable 5.1",
+    "Claude Opus 5"
    ],
    "confidence": "Clear lead",
    "evidence": "Tests plus votes",
@@ -31110,14 +31110,14 @@
     ]
    ],
    "missing": [
-    "Claude Opus 5",
-    "GPT-5.6 Sol",
-    "GPT-5.6 Terra",
     "Claude Fable 5",
-    "Grok 4.6",
-    "GPT-5.6 Luna",
+    "GPT-5.6 Sol",
     "GPT-6 Astra",
-    "Claude Fable 5.1"
+    "Grok 4.6",
+    "GPT-5.6 Terra",
+    "GPT-5.6 Luna",
+    "Claude Fable 5.1",
+    "Claude Opus 5"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -31401,14 +31401,14 @@
     ]
    ],
    "missing": [
-    "Claude Opus 5",
     "GPT-5.6 Sol",
-    "Grok 4.6",
-    "GPT-5.6 Luna",
     "GPT-6 Astra",
     "GPT-5.6 Terra",
     "Claude Fable 5",
-    "Claude Fable 5.1"
+    "Grok 4.6",
+    "GPT-5.6 Luna",
+    "Claude Fable 5.1",
+    "Claude Opus 5"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -31890,6 +31890,15 @@
    "items": "7",
    "pr": "366",
    "notes": "terminal carried forward; scicode carried forward; tau carried forward; lcr carried forward; gap: c"
+  },
+  {
+   "agent": "Daily rebuild",
+   "date": "2026-12-11",
+   "time": "10:10",
+   "status": "partial",
+   "items": "0",
+   "pr": "367",
+   "notes": "numbers carried forward (--no-fetch)"
   },
   {
    "agent": "Benchmark Scout",
