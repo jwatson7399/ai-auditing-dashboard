@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "date": "2026-12-15",
- "built_at": "2026-12-15T15:09:22+00:00",
- "built_by": "tools/rebuild.py, GitHub Actions run 377",
- "built_at_et": "10:09 AM",
+ "built_at": "2026-12-15T15:33:34+00:00",
+ "built_by": "tools/rebuild.py, GitHub Actions run 378",
+ "built_at_et": "10:33 AM",
  "status": "partial",
  "status_notes": [
   "numbers carried forward (--no-fetch)"
@@ -29366,14 +29366,14 @@
      null
     ],
     [
-     "GPT-5.6 Terra",
-     74.8,
-     "chatgpt"
-    ],
-    [
      "Kimi K3",
      74.8,
      null
+    ],
+    [
+     "GPT-5.6 Terra",
+     74.8,
+     "chatgpt"
     ],
     [
      "Qwen3.8 Max",
@@ -29786,12 +29786,12 @@
      null
     ],
     [
-     "Qwen3.5 9B",
+     "gpt-oss-120b",
      29.3,
      null
     ],
     [
-     "gpt-oss-120b",
+     "Qwen3.5 9B",
      29.3,
      null
     ],
@@ -30233,14 +30233,14 @@
     ]
    ],
    "missing": [
-    "GPT-5.6 Luna",
-    "GPT-6 Astra",
     "GPT-5.6 Sol",
-    "GPT-5.6 Terra",
+    "Claude Opus 5",
     "Claude Fable 5.1",
+    "GPT-5.6 Terra",
     "Claude Fable 5",
+    "GPT-5.6 Luna",
     "Grok 4.6",
-    "Claude Opus 5"
+    "GPT-6 Astra"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -30545,12 +30545,12 @@
      null
     ],
     [
-     "Recraft V4.1 Utility",
+     "Wan 2.6 Image",
      54.6,
      null
     ],
     [
-     "Wan 2.6 Image",
+     "Recraft V4.1 Utility",
      54.6,
      null
     ],
@@ -30585,12 +30585,12 @@
      null
     ],
     [
-     "FLUX.2 [max]",
+     "Recraft V4.1 Utility Pro",
      53.2,
      null
     ],
     [
-     "Recraft V4.1 Utility Pro",
+     "FLUX.2 [max]",
      53.2,
      null
     ],
@@ -30665,12 +30665,12 @@
      null
     ],
     [
-     "Wan 2.7",
+     "Qwen Image 2.0 (2026-03-03)",
      47.7,
      null
     ],
     [
-     "Qwen Image 2.0 (2026-03-03)",
+     "Wan 2.7",
      47.7,
      null
     ],
@@ -30695,12 +30695,12 @@
      null
     ],
     [
-     "Ideogram 4.6 (High)",
+     "FLUX.2 [dev] Flash",
      46.2,
      null
     ],
     [
-     "FLUX.2 [dev] Flash",
+     "Ideogram 4.6 (High)",
      46.2,
      null
     ],
@@ -31071,14 +31071,14 @@
     ]
    ],
    "missing": [
-    "Claude Fable 5",
     "GPT-5.6 Luna",
-    "Grok 4.6",
-    "GPT-6 Astra",
-    "Claude Opus 5",
     "GPT-5.6 Sol",
+    "Claude Opus 5",
+    "Grok 4.6",
+    "Claude Fable 5.1",
     "GPT-5.6 Terra",
-    "Claude Fable 5.1"
+    "Claude Fable 5",
+    "GPT-6 Astra"
    ],
    "confidence": "Clear lead",
    "evidence": "Tests plus votes",
@@ -31217,14 +31217,14 @@
     ]
    ],
    "missing": [
-    "Claude Fable 5",
     "GPT-5.6 Luna",
-    "Grok 4.6",
-    "GPT-6 Astra",
-    "Claude Opus 5",
     "GPT-5.6 Sol",
+    "Claude Opus 5",
+    "Grok 4.6",
+    "Claude Fable 5.1",
     "GPT-5.6 Terra",
-    "Claude Fable 5.1"
+    "Claude Fable 5",
+    "GPT-6 Astra"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -31508,14 +31508,14 @@
     ]
    ],
    "missing": [
-    "GPT-5.6 Luna",
-    "GPT-6 Astra",
     "GPT-5.6 Sol",
-    "GPT-5.6 Terra",
+    "Claude Opus 5",
     "Claude Fable 5.1",
+    "GPT-5.6 Terra",
     "Claude Fable 5",
+    "GPT-5.6 Luna",
     "Grok 4.6",
-    "Claude Opus 5"
+    "GPT-6 Astra"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -32051,6 +32051,15 @@
    "items": "7",
    "pr": "376",
    "notes": "terminal carried forward; scicode carried forward; tau carried forward; lcr carried forward; gap: c"
+  },
+  {
+   "agent": "Daily rebuild",
+   "date": "2026-12-15",
+   "time": "10:09",
+   "status": "partial",
+   "items": "0",
+   "pr": "377",
+   "notes": "numbers carried forward (--no-fetch)"
   },
   {
    "agent": "Benchmark Scout",
