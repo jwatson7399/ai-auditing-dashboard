@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "date": "2026-12-15",
- "built_at": "2026-12-15T15:33:34+00:00",
- "built_by": "tools/rebuild.py, GitHub Actions run 378",
- "built_at_et": "10:33 AM",
+ "built_at": "2026-12-15T15:45:25+00:00",
+ "built_by": "tools/rebuild.py, GitHub Actions run 379",
+ "built_at_et": "10:45 AM",
  "status": "partial",
  "status_notes": [
   "numbers carried forward (--no-fetch)"
@@ -29786,12 +29786,12 @@
      null
     ],
     [
-     "gpt-oss-120b",
+     "Qwen3.5 9B",
      29.3,
      null
     ],
     [
-     "Qwen3.5 9B",
+     "gpt-oss-120b",
      29.3,
      null
     ],
@@ -30233,14 +30233,14 @@
     ]
    ],
    "missing": [
-    "GPT-5.6 Sol",
+    "GPT-6 Astra",
     "Claude Opus 5",
-    "Claude Fable 5.1",
-    "GPT-5.6 Terra",
-    "Claude Fable 5",
-    "GPT-5.6 Luna",
+    "GPT-5.6 Sol",
     "Grok 4.6",
-    "GPT-6 Astra"
+    "GPT-5.6 Terra",
+    "Claude Fable 5.1",
+    "GPT-5.6 Luna",
+    "Claude Fable 5"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -30365,12 +30365,12 @@
      null
     ],
     [
-     "GPT Image 2.5 Flare (max)",
+     "Nano Banana 3",
      90.1,
      null
     ],
     [
-     "Nano Banana 3",
+     "GPT Image 2.5 Flare (max)",
      90.1,
      null
     ],
@@ -30565,12 +30565,12 @@
      null
     ],
     [
-     "Ideogram 4.0 (Quality)",
+     "FLUX.2 [flex]",
      54.2,
      null
     ],
     [
-     "FLUX.2 [flex]",
+     "Ideogram 4.0 (Quality)",
      54.2,
      null
     ],
@@ -30585,12 +30585,12 @@
      null
     ],
     [
-     "Recraft V4.1 Utility Pro",
+     "FLUX.2 [max]",
      53.2,
      null
     ],
     [
-     "FLUX.2 [max]",
+     "Recraft V4.1 Utility Pro",
      53.2,
      null
     ],
@@ -30620,12 +30620,12 @@
      null
     ],
     [
-     "Ideogram 4.0",
+     "FLUX.2 [pro]",
      49.8,
      null
     ],
     [
-     "FLUX.2 [pro]",
+     "Ideogram 4.0",
      49.8,
      null
     ],
@@ -30640,12 +30640,12 @@
      null
     ],
     [
-     "Luma UNI 1",
+     "FLUX.2 [dev] Turbo",
      49.0,
      null
     ],
     [
-     "FLUX.2 [dev] Turbo",
+     "Luma UNI 1",
      49.0,
      null
     ],
@@ -30665,12 +30665,12 @@
      null
     ],
     [
-     "Qwen Image 2.0 (2026-03-03)",
+     "Wan 2.7",
      47.7,
      null
     ],
     [
-     "Wan 2.7",
+     "Qwen Image 2.0 (2026-03-03)",
      47.7,
      null
     ],
@@ -30760,12 +30760,12 @@
      null
     ],
     [
-     "ADM 3 Cloud (Image)",
+     "Qwen Image",
      32.6,
      null
     ],
     [
-     "Qwen Image",
+     "ADM 3 Cloud (Image)",
      32.6,
      null
     ],
@@ -30815,12 +30815,12 @@
      null
     ],
     [
-     "MAGI-2",
+     "Kung Fu Santa Preview",
      87.1,
      null
     ],
     [
-     "Kung Fu Santa Preview",
+     "MAGI-2",
      87.1,
      null
     ],
@@ -31020,12 +31020,12 @@
      null
     ],
     [
-     "Boreal",
+     "Pika 2.5",
      7.6,
      null
     ],
     [
-     "Pika 2.5",
+     "Boreal",
      7.6,
      null
     ],
@@ -31071,14 +31071,14 @@
     ]
    ],
    "missing": [
-    "GPT-5.6 Luna",
-    "GPT-5.6 Sol",
+    "GPT-6 Astra",
     "Claude Opus 5",
     "Grok 4.6",
-    "Claude Fable 5.1",
     "GPT-5.6 Terra",
-    "Claude Fable 5",
-    "GPT-6 Astra"
+    "GPT-5.6 Sol",
+    "Claude Fable 5.1",
+    "GPT-5.6 Luna",
+    "Claude Fable 5"
    ],
    "confidence": "Clear lead",
    "evidence": "Tests plus votes",
@@ -31217,14 +31217,14 @@
     ]
    ],
    "missing": [
-    "GPT-5.6 Luna",
-    "GPT-5.6 Sol",
+    "GPT-6 Astra",
     "Claude Opus 5",
     "Grok 4.6",
-    "Claude Fable 5.1",
     "GPT-5.6 Terra",
-    "Claude Fable 5",
-    "GPT-6 Astra"
+    "GPT-5.6 Sol",
+    "Claude Fable 5.1",
+    "GPT-5.6 Luna",
+    "Claude Fable 5"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -31508,14 +31508,14 @@
     ]
    ],
    "missing": [
-    "GPT-5.6 Sol",
+    "GPT-6 Astra",
     "Claude Opus 5",
-    "Claude Fable 5.1",
-    "GPT-5.6 Terra",
-    "Claude Fable 5",
-    "GPT-5.6 Luna",
+    "GPT-5.6 Sol",
     "Grok 4.6",
-    "GPT-6 Astra"
+    "GPT-5.6 Terra",
+    "Claude Fable 5.1",
+    "GPT-5.6 Luna",
+    "Claude Fable 5"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -32059,6 +32059,15 @@
    "status": "partial",
    "items": "0",
    "pr": "377",
+   "notes": "numbers carried forward (--no-fetch)"
+  },
+  {
+   "agent": "Daily rebuild",
+   "date": "2026-12-15",
+   "time": "10:33",
+   "status": "partial",
+   "items": "0",
+   "pr": "378",
    "notes": "numbers carried forward (--no-fetch)"
   },
   {
