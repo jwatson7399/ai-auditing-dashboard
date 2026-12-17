@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "date": "2026-12-17",
- "built_at": "2026-12-17T15:16:24+00:00",
- "built_by": "tools/rebuild.py, GitHub Actions run 384",
- "built_at_et": "10:16 AM",
+ "built_at": "2026-12-17T15:37:01+00:00",
+ "built_by": "tools/rebuild.py, GitHub Actions run 385",
+ "built_at_et": "10:37 AM",
  "status": "partial",
  "status_notes": [
   "numbers carried forward (--no-fetch)"
@@ -29581,14 +29581,14 @@
      null
     ],
     [
-     "GPT-5.6 Terra",
-     74.8,
-     "chatgpt"
-    ],
-    [
      "Kimi K3",
      74.8,
      null
+    ],
+    [
+     "GPT-5.6 Terra",
+     74.8,
+     "chatgpt"
     ],
     [
      "Qwen3.8 Max",
@@ -30448,14 +30448,14 @@
     ]
    ],
    "missing": [
-    "Grok 4.6",
-    "GPT-5.6 Terra",
-    "Claude Fable 5.1",
-    "Claude Opus 5",
-    "GPT-6 Astra",
-    "Claude Fable 5",
     "GPT-5.6 Luna",
-    "GPT-5.6 Sol"
+    "Claude Opus 5",
+    "GPT-5.6 Terra",
+    "GPT-6 Astra",
+    "Claude Fable 5.1",
+    "GPT-5.6 Sol",
+    "Claude Fable 5",
+    "Grok 4.6"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -30580,12 +30580,12 @@
      null
     ],
     [
-     "GPT Image 2.5 Flare (max)",
+     "Nano Banana 3",
      90.1,
      null
     ],
     [
-     "Nano Banana 3",
+     "GPT Image 2.5 Flare (max)",
      90.1,
      null
     ],
@@ -30760,12 +30760,12 @@
      null
     ],
     [
-     "Luma UNI 1 Max",
+     "Wan 2.6 Image",
      54.6,
      null
     ],
     [
-     "Wan 2.6 Image",
+     "Luma UNI 1 Max",
      54.6,
      null
     ],
@@ -30830,12 +30830,12 @@
      null
     ],
     [
-     "FLUX.2 [pro]",
+     "Ideogram 4.0",
      49.8,
      null
     ],
     [
-     "Ideogram 4.0",
+     "FLUX.2 [pro]",
      49.8,
      null
     ],
@@ -30850,12 +30850,12 @@
      null
     ],
     [
-     "Luma UNI 1",
+     "FLUX.2 [dev] Turbo",
      49.0,
      null
     ],
     [
-     "FLUX.2 [dev] Turbo",
+     "Luma UNI 1",
      49.0,
      null
     ],
@@ -30895,12 +30895,12 @@
      null
     ],
     [
-     "Ideogram 4.0 Instant",
+     "Ideogram 4.0 Fast (Quality)",
      46.4,
      null
     ],
     [
-     "Ideogram 4.0 Fast (Quality)",
+     "Ideogram 4.0 Instant",
      46.4,
      null
     ],
@@ -31012,15 +31012,15 @@
    "name": "Video generation",
    "pick": null,
    "runner": null,
-   "overall": "PixVerse V7",
+   "overall": "HappyWan",
    "rows": [
     [
-     "PixVerse V7",
+     "HappyWan",
      100.0,
      null
     ],
     [
-     "HappyWan",
+     "PixVerse V7",
      100.0,
      null
     ],
@@ -31281,14 +31281,14 @@
     ]
    ],
    "missing": [
-    "Grok 4.6",
-    "GPT-5.6 Terra",
     "GPT-6 Astra",
-    "Claude Fable 5",
     "Claude Fable 5.1",
     "GPT-5.6 Luna",
+    "Claude Opus 5",
     "GPT-5.6 Sol",
-    "Claude Opus 5"
+    "Claude Fable 5",
+    "Grok 4.6",
+    "GPT-5.6 Terra"
    ],
    "confidence": "Clear lead",
    "evidence": "Tests plus votes",
@@ -31427,14 +31427,14 @@
     ]
    ],
    "missing": [
-    "Grok 4.6",
-    "GPT-5.6 Terra",
     "GPT-6 Astra",
-    "Claude Fable 5",
     "Claude Fable 5.1",
     "GPT-5.6 Luna",
+    "Claude Opus 5",
     "GPT-5.6 Sol",
-    "Claude Opus 5"
+    "Claude Fable 5",
+    "Grok 4.6",
+    "GPT-5.6 Terra"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -31718,14 +31718,14 @@
     ]
    ],
    "missing": [
-    "Grok 4.6",
-    "GPT-5.6 Terra",
-    "Claude Fable 5.1",
-    "Claude Opus 5",
-    "GPT-6 Astra",
-    "Claude Fable 5",
     "GPT-5.6 Luna",
-    "GPT-5.6 Sol"
+    "Claude Opus 5",
+    "GPT-5.6 Terra",
+    "GPT-6 Astra",
+    "Claude Fable 5.1",
+    "GPT-5.6 Sol",
+    "Claude Fable 5",
+    "Grok 4.6"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -32314,6 +32314,15 @@
    "status": "partial",
    "items": "0",
    "pr": "383",
+   "notes": "numbers carried forward (--no-fetch)"
+  },
+  {
+   "agent": "Daily rebuild",
+   "date": "2026-12-17",
+   "time": "10:16",
+   "status": "partial",
+   "items": "0",
+   "pr": "384",
    "notes": "numbers carried forward (--no-fetch)"
   },
   {
