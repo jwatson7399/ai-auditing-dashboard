@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "date": "2026-12-19",
- "built_at": "2026-12-19T15:07:08+00:00",
- "built_by": "tools/rebuild.py, GitHub Actions run 388",
- "built_at_et": "10:07 AM",
+ "built_at": "2026-12-19T15:16:38+00:00",
+ "built_by": "tools/rebuild.py, GitHub Actions run 389",
+ "built_at_et": "10:16 AM",
  "status": "partial",
  "status_notes": [
   "numbers carried forward (--no-fetch)"
@@ -28208,12 +28208,12 @@
      null
     ],
     [
-     "gpt-oss-120b",
+     "Qwen3.5 9B",
      29.3,
      null
     ],
     [
-     "Qwen3.5 9B",
+     "gpt-oss-120b",
      29.3,
      null
     ],
@@ -28655,14 +28655,14 @@
     ]
    ],
    "missing": [
-    "Grok 4.6",
-    "GPT-5.6 Terra",
-    "Claude Fable 5",
-    "GPT-6 Astra",
-    "Claude Opus 5",
     "GPT-5.6 Luna",
-    "Claude Fable 5.1",
-    "GPT-5.6 Sol"
+    "GPT-6 Astra",
+    "Grok 4.6",
+    "Claude Opus 5",
+    "Claude Fable 5",
+    "GPT-5.6 Terra",
+    "GPT-5.6 Sol",
+    "Claude Fable 5.1"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -28787,12 +28787,12 @@
      null
     ],
     [
-     "Nano Banana 3",
+     "GPT Image 2.5 Flare (max)",
      89.9,
      null
     ],
     [
-     "GPT Image 2.5 Flare (max)",
+     "Nano Banana 3",
      89.9,
      null
     ],
@@ -28932,12 +28932,12 @@
      null
     ],
     [
-     "MAI-Image-2.5-Flash",
+     "FLUX 3 Image Klein",
      56.4,
      null
     ],
     [
-     "FLUX 3 Image Klein",
+     "MAI-Image-2.5-Flash",
      56.4,
      null
     ],
@@ -29112,12 +29112,12 @@
      null
     ],
     [
-     "Ideogram 4.0 Instant",
+     "Wan 2.7 Pro",
      45.9,
      null
     ],
     [
-     "Wan 2.7 Pro",
+     "Ideogram 4.0 Instant",
      45.9,
      null
     ],
@@ -29227,12 +29227,12 @@
      null
     ],
     [
-     "HappyWan",
+     "PixVerse V7",
      88.4,
      null
     ],
     [
-     "PixVerse V7",
+     "HappyWan",
      88.4,
      null
     ],
@@ -29262,12 +29262,12 @@
      null
     ],
     [
-     "Hyperflow H3",
+     "MiniMax H3 Max",
      75.1,
      null
     ],
     [
-     "MiniMax H3 Max",
+     "Hyperflow H3",
      75.1,
      null
     ],
@@ -29493,14 +29493,14 @@
     ]
    ],
    "missing": [
-    "Grok 4.6",
-    "GPT-6 Astra",
-    "Claude Opus 5",
-    "GPT-5.6 Terra",
-    "GPT-5.6 Luna",
-    "Claude Fable 5.1",
     "Claude Fable 5",
-    "GPT-5.6 Sol"
+    "GPT-5.6 Luna",
+    "GPT-6 Astra",
+    "Grok 4.6",
+    "GPT-5.6 Terra",
+    "GPT-5.6 Sol",
+    "Claude Fable 5.1",
+    "Claude Opus 5"
    ],
    "confidence": "Clear lead",
    "evidence": "Tests plus votes",
@@ -29639,14 +29639,14 @@
     ]
    ],
    "missing": [
-    "Grok 4.6",
-    "GPT-6 Astra",
-    "Claude Opus 5",
-    "GPT-5.6 Terra",
-    "GPT-5.6 Luna",
-    "Claude Fable 5.1",
     "Claude Fable 5",
-    "GPT-5.6 Sol"
+    "GPT-5.6 Luna",
+    "GPT-6 Astra",
+    "Grok 4.6",
+    "GPT-5.6 Terra",
+    "GPT-5.6 Sol",
+    "Claude Fable 5.1",
+    "Claude Opus 5"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -29930,14 +29930,14 @@
     ]
    ],
    "missing": [
-    "Grok 4.6",
-    "GPT-5.6 Terra",
-    "Claude Fable 5",
-    "GPT-6 Astra",
-    "Claude Opus 5",
     "GPT-5.6 Luna",
-    "Claude Fable 5.1",
-    "GPT-5.6 Sol"
+    "GPT-6 Astra",
+    "Grok 4.6",
+    "Claude Opus 5",
+    "Claude Fable 5",
+    "GPT-5.6 Terra",
+    "GPT-5.6 Sol",
+    "Claude Fable 5.1"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -30545,6 +30545,15 @@
    "items": "7",
    "pr": "387",
    "notes": "terminal carried forward; scicode carried forward; tau carried forward; lcr carried forward; gap: g"
+  },
+  {
+   "agent": "Daily rebuild",
+   "date": "2026-12-19",
+   "time": "10:07",
+   "status": "partial",
+   "items": "0",
+   "pr": "388",
+   "notes": "numbers carried forward (--no-fetch)"
   },
   {
    "agent": "Benchmark Scout",
