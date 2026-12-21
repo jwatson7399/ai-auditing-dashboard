@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "date": "2026-12-21",
- "built_at": "2026-12-21T15:26:05+00:00",
- "built_by": "tools/rebuild.py, GitHub Actions run 395",
- "built_at_et": "10:26 AM",
+ "built_at": "2026-12-21T15:30:34+00:00",
+ "built_by": "tools/rebuild.py, GitHub Actions run 396",
+ "built_at_et": "10:30 AM",
  "status": "partial",
  "status_notes": [
   "numbers carried forward (--no-fetch)"
@@ -28794,14 +28794,14 @@
     ]
    ],
    "missing": [
-    "GPT-6 Astra",
-    "Grok 4.6",
     "Claude Fable 5.1",
-    "Claude Fable 5",
-    "GPT-5.6 Sol",
-    "GPT-5.6 Terra",
+    "GPT-6 Astra",
     "GPT-5.6 Luna",
-    "Claude Opus 5"
+    "GPT-5.6 Sol",
+    "Claude Opus 5",
+    "Claude Fable 5",
+    "GPT-5.6 Terra",
+    "Grok 4.6"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -28926,12 +28926,12 @@
      null
     ],
     [
-     "Nano Banana 3",
+     "GPT Image 2.5 Flare (max)",
      89.9,
      null
     ],
     [
-     "GPT Image 2.5 Flare (max)",
+     "Nano Banana 3",
      89.9,
      null
     ],
@@ -29101,7 +29101,7 @@
      null
     ],
     [
-     "Recraft V4.1 Utility",
+     "Wan 2.6 Image",
      54.1,
      null
     ],
@@ -29111,12 +29111,12 @@
      null
     ],
     [
-     "Wan 2.6 Image",
+     "Qwen-Image-2.1-Turbo",
      54.1,
      null
     ],
     [
-     "Qwen-Image-2.1-Turbo",
+     "Recraft V4.1 Utility",
      54.1,
      null
     ],
@@ -29181,12 +29181,12 @@
      null
     ],
     [
-     "Ideogram 4.0",
+     "FLUX.2 [pro]",
      49.3,
      null
     ],
     [
-     "FLUX.2 [pro]",
+     "Ideogram 4.0",
      49.3,
      null
     ],
@@ -29231,18 +29231,13 @@
      null
     ],
     [
-     "Cosmos3-Super-Text2Image",
-     46.5,
-     null
-    ],
-    [
      "Nano Banana (Gemini 2.5 Flash Image)",
      46.5,
      null
     ],
     [
-     "Ideogram 4.0 Fast (Quality)",
-     46.1,
+     "Cosmos3-Super-Text2Image",
+     46.5,
      null
     ],
     [
@@ -29251,12 +29246,17 @@
      null
     ],
     [
-     "Wan 2.7 Pro",
-     45.9,
+     "Ideogram 4.0 Fast (Quality)",
+     46.1,
      null
     ],
     [
      "Ideogram 4.0 Instant",
+     45.9,
+     null
+    ],
+    [
+     "Wan 2.7 Pro",
      45.9,
      null
     ],
@@ -29276,12 +29276,12 @@
      null
     ],
     [
-     "Cosmos3-Super-Text2Image-4Step",
+     "HunyuanImage 3.5 (Preview)",
      43.8,
      null
     ],
     [
-     "HunyuanImage 3.5 (Preview)",
+     "Cosmos3-Super-Text2Image-4Step",
      43.8,
      null
     ],
@@ -29401,12 +29401,12 @@
      null
     ],
     [
-     "Hyperflow H3",
+     "MiniMax H3 Max",
      75.1,
      null
     ],
     [
-     "MiniMax H3 Max",
+     "Hyperflow H3",
      75.1,
      null
     ],
@@ -29632,14 +29632,14 @@
     ]
    ],
    "missing": [
-    "GPT-6 Astra",
-    "GPT-5.6 Sol",
-    "Grok 4.6",
-    "GPT-5.6 Terra",
-    "GPT-5.6 Luna",
     "Claude Opus 5",
     "Claude Fable 5.1",
-    "Claude Fable 5"
+    "GPT-6 Astra",
+    "GPT-5.6 Luna",
+    "GPT-5.6 Sol",
+    "Claude Fable 5",
+    "GPT-5.6 Terra",
+    "Grok 4.6"
    ],
    "confidence": "Clear lead",
    "evidence": "Tests plus votes",
@@ -29778,14 +29778,14 @@
     ]
    ],
    "missing": [
-    "GPT-6 Astra",
-    "GPT-5.6 Sol",
-    "Grok 4.6",
-    "GPT-5.6 Terra",
-    "GPT-5.6 Luna",
     "Claude Opus 5",
     "Claude Fable 5.1",
-    "Claude Fable 5"
+    "GPT-6 Astra",
+    "GPT-5.6 Luna",
+    "GPT-5.6 Sol",
+    "Claude Fable 5",
+    "GPT-5.6 Terra",
+    "Grok 4.6"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -30069,14 +30069,14 @@
     ]
    ],
    "missing": [
-    "GPT-6 Astra",
-    "Grok 4.6",
     "Claude Fable 5.1",
-    "Claude Fable 5",
-    "GPT-5.6 Sol",
-    "GPT-5.6 Terra",
+    "GPT-6 Astra",
     "GPT-5.6 Luna",
-    "Claude Opus 5"
+    "GPT-5.6 Sol",
+    "Claude Opus 5",
+    "Claude Fable 5",
+    "GPT-5.6 Terra",
+    "Grok 4.6"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -30710,6 +30710,15 @@
    "status": "partial",
    "items": "0",
    "pr": "394",
+   "notes": "numbers carried forward (--no-fetch)"
+  },
+  {
+   "agent": "Daily rebuild",
+   "date": "2026-12-21",
+   "time": "10:26",
+   "status": "partial",
+   "items": "0",
+   "pr": "395",
    "notes": "numbers carried forward (--no-fetch)"
   },
   {
