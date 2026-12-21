@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "date": "2026-12-21",
- "built_at": "2026-12-21T15:16:07+00:00",
- "built_by": "tools/rebuild.py, GitHub Actions run 394",
- "built_at_et": "10:16 AM",
+ "built_at": "2026-12-21T15:26:05+00:00",
+ "built_by": "tools/rebuild.py, GitHub Actions run 395",
+ "built_at_et": "10:26 AM",
  "status": "partial",
  "status_notes": [
   "numbers carried forward (--no-fetch)"
@@ -27927,14 +27927,14 @@
      null
     ],
     [
-     "GPT-5.6 Terra",
-     74.8,
-     "chatgpt"
-    ],
-    [
      "Kimi K3",
      74.8,
      null
+    ],
+    [
+     "GPT-5.6 Terra",
+     74.8,
+     "chatgpt"
     ],
     [
      "Qwen3.8 Max",
@@ -28347,12 +28347,12 @@
      null
     ],
     [
-     "Qwen3.5 9B",
+     "gpt-oss-120b",
      29.3,
      null
     ],
     [
-     "gpt-oss-120b",
+     "Qwen3.5 9B",
      29.3,
      null
     ],
@@ -28795,13 +28795,13 @@
    ],
    "missing": [
     "GPT-6 Astra",
-    "Claude Fable 5",
-    "GPT-5.6 Terra",
     "Grok 4.6",
-    "GPT-5.6 Sol",
-    "Claude Opus 5",
     "Claude Fable 5.1",
-    "GPT-5.6 Luna"
+    "Claude Fable 5",
+    "GPT-5.6 Sol",
+    "GPT-5.6 Terra",
+    "GPT-5.6 Luna",
+    "Claude Opus 5"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -28926,12 +28926,12 @@
      null
     ],
     [
-     "GPT Image 2.5 Flare (max)",
+     "Nano Banana 3",
      89.9,
      null
     ],
     [
-     "Nano Banana 3",
+     "GPT Image 2.5 Flare (max)",
      89.9,
      null
     ],
@@ -29071,12 +29071,12 @@
      null
     ],
     [
-     "FLUX 3 Image Klein",
+     "MAI-Image-2.5-Flash",
      56.4,
      null
     ],
     [
-     "MAI-Image-2.5-Flash",
+     "FLUX 3 Image Klein",
      56.4,
      null
     ],
@@ -29101,22 +29101,22 @@
      null
     ],
     [
-     "Luma UNI 1 Max",
-     54.1,
-     null
-    ],
-    [
-     "Qwen-Image-2.1-Turbo",
-     54.1,
-     null
-    ],
-    [
      "Recraft V4.1 Utility",
      54.1,
      null
     ],
     [
+     "Luma UNI 1 Max",
+     54.1,
+     null
+    ],
+    [
      "Wan 2.6 Image",
+     54.1,
+     null
+    ],
+    [
+     "Qwen-Image-2.1-Turbo",
      54.1,
      null
     ],
@@ -29231,18 +29231,13 @@
      null
     ],
     [
-     "Nano Banana (Gemini 2.5 Flash Image)",
-     46.5,
-     null
-    ],
-    [
      "Cosmos3-Super-Text2Image",
      46.5,
      null
     ],
     [
-     "Ideogram 4.6 (High)",
-     46.1,
+     "Nano Banana (Gemini 2.5 Flash Image)",
+     46.5,
      null
     ],
     [
@@ -29251,12 +29246,17 @@
      null
     ],
     [
-     "Ideogram 4.0 Instant",
-     45.9,
+     "Ideogram 4.6 (High)",
+     46.1,
      null
     ],
     [
      "Wan 2.7 Pro",
+     45.9,
+     null
+    ],
+    [
+     "Ideogram 4.0 Instant",
      45.9,
      null
     ],
@@ -29276,12 +29276,12 @@
      null
     ],
     [
-     "HunyuanImage 3.5 (Preview)",
+     "Cosmos3-Super-Text2Image-4Step",
      43.8,
      null
     ],
     [
-     "Cosmos3-Super-Text2Image-4Step",
+     "HunyuanImage 3.5 (Preview)",
      43.8,
      null
     ],
@@ -29366,12 +29366,12 @@
      null
     ],
     [
-     "PixVerse V7",
+     "HappyWan",
      88.4,
      null
     ],
     [
-     "HappyWan",
+     "PixVerse V7",
      88.4,
      null
     ],
@@ -29401,12 +29401,12 @@
      null
     ],
     [
-     "MiniMax H3 Max",
+     "Hyperflow H3",
      75.1,
      null
     ],
     [
-     "Hyperflow H3",
+     "MiniMax H3 Max",
      75.1,
      null
     ],
@@ -29632,14 +29632,14 @@
     ]
    ],
    "missing": [
-    "GPT-5.6 Sol",
     "GPT-6 Astra",
-    "Claude Fable 5",
+    "GPT-5.6 Sol",
+    "Grok 4.6",
     "GPT-5.6 Terra",
+    "GPT-5.6 Luna",
     "Claude Opus 5",
     "Claude Fable 5.1",
-    "GPT-5.6 Luna",
-    "Grok 4.6"
+    "Claude Fable 5"
    ],
    "confidence": "Clear lead",
    "evidence": "Tests plus votes",
@@ -29778,14 +29778,14 @@
     ]
    ],
    "missing": [
-    "GPT-5.6 Sol",
     "GPT-6 Astra",
-    "Claude Fable 5",
+    "GPT-5.6 Sol",
+    "Grok 4.6",
     "GPT-5.6 Terra",
+    "GPT-5.6 Luna",
     "Claude Opus 5",
     "Claude Fable 5.1",
-    "GPT-5.6 Luna",
-    "Grok 4.6"
+    "Claude Fable 5"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -30070,13 +30070,13 @@
    ],
    "missing": [
     "GPT-6 Astra",
-    "Claude Fable 5",
-    "GPT-5.6 Terra",
     "Grok 4.6",
-    "GPT-5.6 Sol",
-    "Claude Opus 5",
     "Claude Fable 5.1",
-    "GPT-5.6 Luna"
+    "Claude Fable 5",
+    "GPT-5.6 Sol",
+    "GPT-5.6 Terra",
+    "GPT-5.6 Luna",
+    "Claude Opus 5"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -30701,6 +30701,15 @@
    "status": "partial",
    "items": "0",
    "pr": "393",
+   "notes": "numbers carried forward (--no-fetch)"
+  },
+  {
+   "agent": "Daily rebuild",
+   "date": "2026-12-21",
+   "time": "10:16",
+   "status": "partial",
+   "items": "0",
+   "pr": "394",
    "notes": "numbers carried forward (--no-fetch)"
   },
   {
