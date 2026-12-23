@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "date": "2026-12-23",
- "built_at": "2026-12-23T15:29:24+00:00",
- "built_by": "tools/rebuild.py, GitHub Actions run 400",
- "built_at_et": "10:29 AM",
+ "built_at": "2026-12-23T15:34:16+00:00",
+ "built_by": "tools/rebuild.py, GitHub Actions run 401",
+ "built_at_et": "10:34 AM",
  "status": "partial",
  "status_notes": [
   "numbers carried forward (--no-fetch)"
@@ -29252,14 +29252,14 @@
     ]
    ],
    "missing": [
+    "Claude Opus 5",
+    "Claude Fable 5.1",
     "GPT-5.6 Luna",
-    "GPT-6 Astra",
+    "Grok 4.6",
     "GPT-5.6 Terra",
     "GPT-5.6 Sol",
-    "Claude Opus 5",
     "Claude Fable 5",
-    "Grok 4.6",
-    "Claude Fable 5.1"
+    "GPT-6 Astra"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -29639,12 +29639,12 @@
      null
     ],
     [
-     "FLUX.2 [pro]",
+     "Ming-Image-0.1-Design",
      49.6,
      null
     ],
     [
-     "Ming-Image-0.1-Design",
+     "FLUX.2 [pro]",
      49.6,
      null
     ],
@@ -29694,12 +29694,12 @@
      null
     ],
     [
-     "Cosmos3-Super-Text2Image",
+     "Nano Banana (Gemini 2.5 Flash Image)",
      46.6,
      null
     ],
     [
-     "Nano Banana (Gemini 2.5 Flash Image)",
+     "Cosmos3-Super-Text2Image",
      46.6,
      null
     ],
@@ -29709,12 +29709,12 @@
      null
     ],
     [
-     "Ideogram 4.0 Fast (Quality)",
+     "Ideogram 4.0 Instant",
      46.0,
      null
     ],
     [
-     "Ideogram 4.0 Instant",
+     "Ideogram 4.0 Fast (Quality)",
      46.0,
      null
     ],
@@ -29739,12 +29739,12 @@
      null
     ],
     [
-     "Cosmos3-Super-Text2Image-4Step",
+     "HunyuanImage 3.5 (Preview)",
      43.7,
      null
     ],
     [
-     "HunyuanImage 3.5 (Preview)",
+     "Cosmos3-Super-Text2Image-4Step",
      43.7,
      null
     ],
@@ -29864,12 +29864,12 @@
      null
     ],
     [
-     "MiniMax H3 Max",
+     "Hyperflow H3",
      74.4,
      null
     ],
     [
-     "Hyperflow H3",
+     "MiniMax H3 Max",
      74.4,
      null
     ],
@@ -29909,12 +29909,12 @@
      null
     ],
     [
-     "Pika H3 Flex",
+     "FLUX 3.1 (Quality)",
      65.1,
      null
     ],
     [
-     "FLUX 3.1 (Quality)",
+     "Pika H3 Flex",
      65.1,
      null
     ],
@@ -30090,14 +30090,14 @@
     ]
    ],
    "missing": [
+    "Claude Opus 5",
     "GPT-5.6 Luna",
-    "GPT-6 Astra",
-    "Claude Fable 5",
     "Grok 4.6",
     "GPT-5.6 Terra",
-    "GPT-5.6 Sol",
     "Claude Fable 5.1",
-    "Claude Opus 5"
+    "GPT-5.6 Sol",
+    "Claude Fable 5",
+    "GPT-6 Astra"
    ],
    "confidence": "Clear lead",
    "evidence": "Tests plus votes",
@@ -30236,14 +30236,14 @@
     ]
    ],
    "missing": [
+    "Claude Opus 5",
     "GPT-5.6 Luna",
-    "GPT-6 Astra",
-    "Claude Fable 5",
     "Grok 4.6",
     "GPT-5.6 Terra",
-    "GPT-5.6 Sol",
     "Claude Fable 5.1",
-    "Claude Opus 5"
+    "GPT-5.6 Sol",
+    "Claude Fable 5",
+    "GPT-6 Astra"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -30527,14 +30527,14 @@
     ]
    ],
    "missing": [
+    "Claude Opus 5",
+    "Claude Fable 5.1",
     "GPT-5.6 Luna",
-    "GPT-6 Astra",
+    "Grok 4.6",
     "GPT-5.6 Terra",
     "GPT-5.6 Sol",
-    "Claude Opus 5",
     "Claude Fable 5",
-    "Grok 4.6",
-    "Claude Fable 5.1"
+    "GPT-6 Astra"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -31150,6 +31150,15 @@
    "status": "partial",
    "items": "0",
    "pr": "399",
+   "notes": "numbers carried forward (--no-fetch)"
+  },
+  {
+   "agent": "Daily rebuild",
+   "date": "2026-12-23",
+   "time": "10:29",
+   "status": "partial",
+   "items": "0",
+   "pr": "400",
    "notes": "numbers carried forward (--no-fetch)"
   },
   {
