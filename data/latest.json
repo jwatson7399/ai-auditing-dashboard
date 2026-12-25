@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "date": "2026-12-25",
- "built_at": "2026-12-25T15:39:41+00:00",
- "built_by": "tools/rebuild.py, GitHub Actions run 405",
- "built_at_et": "10:39 AM",
+ "built_at": "2026-12-25T15:57:08+00:00",
+ "built_by": "tools/rebuild.py, GitHub Actions run 406",
+ "built_at_et": "10:57 AM",
  "status": "partial",
  "status_notes": [
   "numbers carried forward (--no-fetch)"
@@ -29328,14 +29328,14 @@
     ]
    ],
    "missing": [
-    "GPT-5.6 Terra",
-    "GPT-5.6 Luna",
-    "GPT-6 Astra",
     "Claude Fable 5.1",
-    "Claude Opus 5",
-    "Claude Fable 5",
+    "GPT-6 Astra",
+    "GPT-5.6 Luna",
     "GPT-5.6 Sol",
-    "Grok 4.6"
+    "Grok 4.6",
+    "Claude Fable 5",
+    "GPT-5.6 Terra",
+    "Claude Opus 5"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -29460,12 +29460,12 @@
      null
     ],
     [
-     "GPT Image 2.5 Flare (max)",
+     "Nano Banana 3",
      90.2,
      null
     ],
     [
-     "Nano Banana 3",
+     "GPT Image 2.5 Flare (max)",
      90.2,
      null
     ],
@@ -29640,22 +29640,22 @@
      null
     ],
     [
-     "Wan 2.6 Image",
-     54.2,
-     null
-    ],
-    [
      "Luma UNI 1 Max",
      54.2,
      null
     ],
     [
-     "Qwen-Image-2.1-Turbo",
-     54.0,
+     "Wan 2.6 Image",
+     54.2,
      null
     ],
     [
      "Recraft V4.1 Utility",
+     54.0,
+     null
+    ],
+    [
+     "Qwen-Image-2.1-Turbo",
      54.0,
      null
     ],
@@ -29680,12 +29680,12 @@
      null
     ],
     [
-     "FLUX.2 [max]",
+     "Recraft V4.1 Utility Pro",
      53.1,
      null
     ],
     [
-     "Recraft V4.1 Utility Pro",
+     "FLUX.2 [max]",
      53.1,
      null
     ],
@@ -29790,12 +29790,12 @@
      null
     ],
     [
-     "Ideogram 4.0 Instant",
+     "Ideogram 4.0 Fast (Quality)",
      46.0,
      null
     ],
     [
-     "Ideogram 4.0 Fast (Quality)",
+     "Ideogram 4.0 Instant",
      46.0,
      null
     ],
@@ -29850,12 +29850,12 @@
      null
     ],
     [
-     "ADM 3 Cloud (Image)",
+     "P-Image-Ideogram (Very Low)",
      32.6,
      null
     ],
     [
-     "P-Image-Ideogram (Very Low)",
+     "ADM 3 Cloud (Image)",
      32.6,
      null
     ],
@@ -29915,22 +29915,22 @@
      null
     ],
     [
-     "HappyWan",
-     87.8,
-     null
-    ],
-    [
      "PixVerse V7",
      87.8,
      null
     ],
     [
-     "HeyGen Video 1",
-     75.9,
+     "HappyWan",
+     87.8,
      null
     ],
     [
      "Utopai X",
+     75.9,
+     null
+    ],
+    [
+     "HeyGen Video 1",
      75.9,
      null
     ],
@@ -30176,14 +30176,14 @@
     ]
    ],
    "missing": [
-    "Claude Opus 5",
-    "GPT-5.6 Terra",
-    "GPT-5.6 Luna",
-    "GPT-6 Astra",
+    "Grok 4.6",
     "Claude Fable 5",
     "Claude Fable 5.1",
-    "GPT-5.6 Sol",
-    "Grok 4.6"
+    "GPT-5.6 Terra",
+    "GPT-6 Astra",
+    "Claude Opus 5",
+    "GPT-5.6 Luna",
+    "GPT-5.6 Sol"
    ],
    "confidence": "Clear lead",
    "evidence": "Tests plus votes",
@@ -30322,14 +30322,14 @@
     ]
    ],
    "missing": [
-    "Claude Opus 5",
-    "GPT-5.6 Terra",
-    "GPT-5.6 Luna",
-    "GPT-6 Astra",
+    "Grok 4.6",
     "Claude Fable 5",
     "Claude Fable 5.1",
-    "GPT-5.6 Sol",
-    "Grok 4.6"
+    "GPT-5.6 Terra",
+    "GPT-6 Astra",
+    "Claude Opus 5",
+    "GPT-5.6 Luna",
+    "GPT-5.6 Sol"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -30613,14 +30613,14 @@
     ]
    ],
    "missing": [
-    "GPT-5.6 Terra",
-    "GPT-5.6 Luna",
-    "GPT-6 Astra",
     "Claude Fable 5.1",
-    "Claude Opus 5",
-    "Claude Fable 5",
+    "GPT-6 Astra",
+    "GPT-5.6 Luna",
     "GPT-5.6 Sol",
-    "Grok 4.6"
+    "Grok 4.6",
+    "Claude Fable 5",
+    "GPT-5.6 Terra",
+    "Claude Opus 5"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -31236,6 +31236,15 @@
    "status": "partial",
    "items": "0",
    "pr": "404",
+   "notes": "numbers carried forward (--no-fetch)"
+  },
+  {
+   "agent": "Daily rebuild",
+   "date": "2026-12-25",
+   "time": "10:39",
+   "status": "partial",
+   "items": "0",
+   "pr": "405",
    "notes": "numbers carried forward (--no-fetch)"
   },
   {
