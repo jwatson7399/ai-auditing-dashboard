@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "date": "2026-12-27",
- "built_at": "2026-12-27T15:08:00+00:00",
- "built_by": "tools/rebuild.py, GitHub Actions run 409",
- "built_at_et": "10:08 AM",
+ "built_at": "2026-12-27T15:20:27+00:00",
+ "built_by": "tools/rebuild.py, GitHub Actions run 410",
+ "built_at_et": "10:20 AM",
  "status": "partial",
  "status_notes": [
   "numbers carried forward (--no-fetch)"
@@ -28525,14 +28525,14 @@
      null
     ],
     [
-     "GPT-5.6 Terra",
-     74.8,
-     "chatgpt"
-    ],
-    [
      "Kimi K3",
      74.8,
      null
+    ],
+    [
+     "GPT-5.6 Terra",
+     74.8,
+     "chatgpt"
     ],
     [
      "Qwen3.8 Max",
@@ -29393,13 +29393,13 @@
    ],
    "missing": [
     "Claude Fable 5.1",
-    "GPT-5.6 Sol",
-    "Claude Opus 5",
-    "Grok 4.6",
-    "Claude Fable 5",
-    "GPT-6 Astra",
     "GPT-5.6 Luna",
-    "GPT-5.6 Terra"
+    "Claude Fable 5",
+    "GPT-5.6 Terra",
+    "Claude Opus 5",
+    "GPT-6 Astra",
+    "GPT-5.6 Sol",
+    "Grok 4.6"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -29524,12 +29524,12 @@
      null
     ],
     [
-     "GPT Image 2.5 Flare (max)",
+     "Nano Banana 3",
      90.2,
      null
     ],
     [
-     "Nano Banana 3",
+     "GPT Image 2.5 Flare (max)",
      90.2,
      null
     ],
@@ -29704,12 +29704,12 @@
      null
     ],
     [
-     "Luma UNI 1 Max",
+     "Wan 2.6 Image",
      54.2,
      null
     ],
     [
-     "Wan 2.6 Image",
+     "Luma UNI 1 Max",
      54.2,
      null
     ],
@@ -29744,12 +29744,12 @@
      null
     ],
     [
-     "FLUX.2 [max]",
+     "Recraft V4.1 Utility Pro",
      53.1,
      null
     ],
     [
-     "Recraft V4.1 Utility Pro",
+     "FLUX.2 [max]",
      53.1,
      null
     ],
@@ -29804,12 +29804,12 @@
      null
     ],
     [
-     "Cosmos3-Super-Text2Image (agentic)",
+     "Luma UNI 1",
      48.7,
      null
     ],
     [
-     "Luma UNI 1",
+     "Cosmos3-Super-Text2Image (agentic)",
      48.7,
      null
     ],
@@ -29979,22 +29979,22 @@
      null
     ],
     [
-     "HappyWan",
-     87.8,
-     null
-    ],
-    [
      "PixVerse V7",
      87.8,
      null
     ],
     [
-     "HeyGen Video 1",
-     75.9,
+     "HappyWan",
+     87.8,
      null
     ],
     [
      "Utopai X",
+     75.9,
+     null
+    ],
+    [
+     "HeyGen Video 1",
      75.9,
      null
     ],
@@ -30009,12 +30009,12 @@
      null
     ],
     [
-     "FLUX 3 Max",
+     "MiniMax H3 Max",
      74.3,
      null
     ],
     [
-     "MiniMax H3 Max",
+     "FLUX 3 Max",
      74.3,
      null
     ],
@@ -30240,14 +30240,14 @@
     ]
    ],
    "missing": [
-    "GPT-5.6 Sol",
-    "Claude Opus 5",
-    "Grok 4.6",
-    "Claude Fable 5",
-    "GPT-6 Astra",
+    "Claude Fable 5.1",
     "GPT-5.6 Luna",
     "GPT-5.6 Terra",
-    "Claude Fable 5.1"
+    "Claude Opus 5",
+    "GPT-6 Astra",
+    "Claude Fable 5",
+    "GPT-5.6 Sol",
+    "Grok 4.6"
    ],
    "confidence": "Clear lead",
    "evidence": "Tests plus votes",
@@ -30386,14 +30386,14 @@
     ]
    ],
    "missing": [
-    "GPT-5.6 Sol",
-    "Claude Opus 5",
-    "Grok 4.6",
-    "Claude Fable 5",
-    "GPT-6 Astra",
+    "Claude Fable 5.1",
     "GPT-5.6 Luna",
     "GPT-5.6 Terra",
-    "Claude Fable 5.1"
+    "Claude Opus 5",
+    "GPT-6 Astra",
+    "Claude Fable 5",
+    "GPT-5.6 Sol",
+    "Grok 4.6"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -30678,13 +30678,13 @@
    ],
    "missing": [
     "Claude Fable 5.1",
-    "GPT-5.6 Sol",
-    "Claude Opus 5",
-    "Grok 4.6",
-    "Claude Fable 5",
-    "GPT-6 Astra",
     "GPT-5.6 Luna",
-    "GPT-5.6 Terra"
+    "Claude Fable 5",
+    "GPT-5.6 Terra",
+    "Claude Opus 5",
+    "GPT-6 Astra",
+    "GPT-5.6 Sol",
+    "Grok 4.6"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -31283,6 +31283,15 @@
    "items": "7",
    "pr": "408",
    "notes": "terminal carried forward; scicode carried forward; tau carried forward; lcr carried forward; gap: g"
+  },
+  {
+   "agent": "Daily rebuild",
+   "date": "2026-12-27",
+   "time": "10:08",
+   "status": "partial",
+   "items": "0",
+   "pr": "409",
+   "notes": "numbers carried forward (--no-fetch)"
   },
   {
    "agent": "Benchmark Scout",
