@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "date": "2026-12-29",
- "built_at": "2026-12-29T15:09:11+00:00",
- "built_by": "tools/rebuild.py, GitHub Actions run 415",
- "built_at_et": "10:09 AM",
+ "built_at": "2026-12-29T15:20:20+00:00",
+ "built_by": "tools/rebuild.py, GitHub Actions run 416",
+ "built_at_et": "10:20 AM",
  "status": "partial",
  "status_notes": [
   "numbers carried forward (--no-fetch)"
@@ -29404,14 +29404,14 @@
     ]
    ],
    "missing": [
+    "Claude Fable 5.1",
     "Claude Opus 5",
+    "Grok 4.6",
+    "GPT-6 Astra",
+    "GPT-5.6 Terra",
     "Claude Fable 5",
     "GPT-5.6 Luna",
-    "GPT-5.6 Terra",
-    "GPT-6 Astra",
-    "Claude Fable 5.1",
-    "GPT-5.6 Sol",
-    "Grok 4.6"
+    "GPT-5.6 Sol"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -29526,22 +29526,22 @@
      null
     ],
     [
-     "GPT Image 2.5 Sunburst (max)",
-     93.1,
-     null
-    ],
-    [
      "GPT Image 2.6 Flare (max)",
      93.1,
      null
     ],
     [
-     "GPT Image 2.5 Flare (max)",
-     90.2,
+     "GPT Image 2.5 Sunburst (max)",
+     93.1,
      null
     ],
     [
      "Nano Banana 3",
+     90.2,
+     null
+    ],
+    [
+     "GPT Image 2.5 Flare (max)",
      90.2,
      null
     ],
@@ -29576,12 +29576,12 @@
      null
     ],
     [
-     "Nano Banana 2.1",
+     "MAI-Image-2.6",
      81.6,
      null
     ],
     [
-     "MAI-Image-2.6",
+     "Nano Banana 2.1",
      81.6,
      null
     ],
@@ -29736,12 +29736,12 @@
      null
     ],
     [
-     "Ideogram 4.0 (Quality)",
+     "FLUX.2 [flex]",
      53.8,
      null
     ],
     [
-     "FLUX.2 [flex]",
+     "Ideogram 4.0 (Quality)",
      53.8,
      null
     ],
@@ -29806,12 +29806,12 @@
      null
     ],
     [
-     "FLUX.2 [dev] Turbo",
+     "FLUX.2 [dev]",
      49.2,
      null
     ],
     [
-     "FLUX.2 [dev]",
+     "FLUX.2 [dev] Turbo",
      49.2,
      null
     ],
@@ -29926,12 +29926,12 @@
      null
     ],
     [
-     "P-Image-Ideogram (Very Low)",
+     "ADM 3 Cloud (Image)",
      32.6,
      null
     ],
     [
-     "ADM 3 Cloud (Image)",
+     "P-Image-Ideogram (Very Low)",
      32.6,
      null
     ],
@@ -29991,22 +29991,22 @@
      null
     ],
     [
-     "HappyWan",
-     87.8,
-     null
-    ],
-    [
      "PixVerse V7",
      87.8,
      null
     ],
     [
-     "Utopai X",
-     75.9,
+     "HappyWan",
+     87.8,
      null
     ],
     [
      "HeyGen Video 1",
+     75.9,
+     null
+    ],
+    [
+     "Utopai X",
      75.9,
      null
     ],
@@ -30021,12 +30021,12 @@
      null
     ],
     [
-     "MiniMax H3 Max",
+     "FLUX 3 Max",
      74.3,
      null
     ],
     [
-     "FLUX 3 Max",
+     "MiniMax H3 Max",
      74.3,
      null
     ],
@@ -30252,14 +30252,14 @@
     ]
    ],
    "missing": [
-    "GPT-6 Astra",
-    "Claude Opus 5",
-    "Claude Fable 5.1",
     "Claude Fable 5",
-    "GPT-5.6 Sol",
+    "Claude Fable 5.1",
+    "Claude Opus 5",
     "GPT-5.6 Luna",
+    "Grok 4.6",
+    "GPT-6 Astra",
     "GPT-5.6 Terra",
-    "Grok 4.6"
+    "GPT-5.6 Sol"
    ],
    "confidence": "Clear lead",
    "evidence": "Tests plus votes",
@@ -30398,14 +30398,14 @@
     ]
    ],
    "missing": [
-    "GPT-6 Astra",
-    "Claude Opus 5",
-    "Claude Fable 5.1",
     "Claude Fable 5",
-    "GPT-5.6 Sol",
+    "Claude Fable 5.1",
+    "Claude Opus 5",
     "GPT-5.6 Luna",
+    "Grok 4.6",
+    "GPT-6 Astra",
     "GPT-5.6 Terra",
-    "Grok 4.6"
+    "GPT-5.6 Sol"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -30689,14 +30689,14 @@
     ]
    ],
    "missing": [
+    "Claude Fable 5.1",
     "Claude Opus 5",
+    "Grok 4.6",
+    "GPT-6 Astra",
+    "GPT-5.6 Terra",
     "Claude Fable 5",
     "GPT-5.6 Luna",
-    "GPT-5.6 Terra",
-    "GPT-6 Astra",
-    "Claude Fable 5.1",
-    "GPT-5.6 Sol",
-    "Grok 4.6"
+    "GPT-5.6 Sol"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -31313,6 +31313,15 @@
    "items": "7",
    "pr": "414",
    "notes": "terminal carried forward; scicode carried forward; tau carried forward; lcr carried forward; gap: g"
+  },
+  {
+   "agent": "Daily rebuild",
+   "date": "2026-12-29",
+   "time": "10:09",
+   "status": "partial",
+   "items": "0",
+   "pr": "415",
+   "notes": "numbers carried forward (--no-fetch)"
   },
   {
    "agent": "Benchmark Scout",
