@@ -415,3 +415,4 @@ date,time_et,agent,status,items,pr,notes
 2027-01-01,10:04,rebuild,partial,0,424,numbers carried forward (--no-fetch)
 2027-01-01,10:20,rebuild,partial,0,425,numbers carried forward (--no-fetch)
 2027-01-01,10:32,rebuild,partial,0,426,numbers carried forward (--no-fetch)
+2027-01-01,14:46,rebuild,partial,7,427,terminal carried forward; scicode carried forward; tau carried forward; lcr carried forward; gap: g
