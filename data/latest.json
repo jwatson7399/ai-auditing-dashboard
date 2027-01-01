@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "date": "2027-01-01",
- "built_at": "2027-01-01T15:04:20+00:00",
- "built_by": "tools/rebuild.py, GitHub Actions run 424",
- "built_at_et": "10:04 AM",
+ "built_at": "2027-01-01T15:20:33+00:00",
+ "built_by": "tools/rebuild.py, GitHub Actions run 425",
+ "built_at_et": "10:20 AM",
  "status": "partial",
  "status_notes": [
   "numbers carried forward (--no-fetch)"
@@ -29131,12 +29131,12 @@
      null
     ],
     [
-     "Qwen3.5 9B",
+     "gpt-oss-120b",
      29.3,
      null
     ],
     [
-     "gpt-oss-120b",
+     "Qwen3.5 9B",
      29.3,
      null
     ],
@@ -29579,12 +29579,12 @@
    ],
    "missing": [
     "Claude Opus 5",
-    "GPT-6 Astra",
     "GPT-5.6 Terra",
-    "Claude Fable 5.1",
-    "Grok 4.6",
     "GPT-5.6 Sol",
+    "Grok 4.6",
+    "GPT-6 Astra",
     "GPT-5.6 Luna",
+    "Claude Fable 5.1",
     "Claude Fable 5"
    ],
    "confidence": "Clear lead",
@@ -29755,12 +29755,12 @@
      null
     ],
     [
-     "MAI-Image-2.6",
+     "Nano Banana 2.1",
      81.6,
      null
     ],
     [
-     "Nano Banana 2.1",
+     "MAI-Image-2.6",
      81.6,
      null
     ],
@@ -29895,22 +29895,22 @@
      null
     ],
     [
-     "Luma UNI 1 Max",
-     54.2,
-     null
-    ],
-    [
      "Wan 2.6 Image",
      54.2,
      null
     ],
     [
-     "Qwen-Image-2.1-Turbo",
-     54.0,
+     "Luma UNI 1 Max",
+     54.2,
      null
     ],
     [
      "Recraft V4.1 Utility",
+     54.0,
+     null
+    ],
+    [
+     "Qwen-Image-2.1-Turbo",
      54.0,
      null
     ],
@@ -29945,12 +29945,12 @@
      null
     ],
     [
-     "Krea 2 Medium Turbo",
+     "Ideogram 4.5 (High)",
      52.7,
      null
     ],
     [
-     "Ideogram 4.5 (High)",
+     "Krea 2 Medium Turbo",
      52.7,
      null
     ],
@@ -29985,22 +29985,22 @@
      null
     ],
     [
-     "FLUX.2 [dev]",
-     49.2,
-     null
-    ],
-    [
      "FLUX.2 [dev] Turbo",
      49.2,
      null
     ],
     [
-     "Luma UNI 1",
-     48.7,
+     "FLUX.2 [dev]",
+     49.2,
      null
     ],
     [
      "Cosmos3-Super-Text2Image (agentic)",
+     48.7,
+     null
+    ],
+    [
+     "Luma UNI 1",
      48.7,
      null
     ],
@@ -30200,17 +30200,17 @@
      null
     ],
     [
+     "Hyperflow H3",
+     74.5,
+     null
+    ],
+    [
      "MiniMax H3 Max",
      74.5,
      null
     ],
     [
      "FLUX 3 Max",
-     74.5,
-     null
-    ],
-    [
-     "Hyperflow H3",
      74.5,
      null
     ],
@@ -30380,12 +30380,12 @@
      null
     ],
     [
-     "Boreal",
+     "Pika 2.5",
      6.2,
      null
     ],
     [
-     "Pika 2.5",
+     "Boreal",
      6.2,
      null
     ],
@@ -30431,14 +30431,14 @@
     ]
    ],
    "missing": [
-    "Grok 4.6",
     "Claude Opus 5",
     "GPT-6 Astra",
+    "GPT-5.6 Luna",
+    "Claude Fable 5.1",
+    "Claude Fable 5",
     "GPT-5.6 Terra",
     "GPT-5.6 Sol",
-    "GPT-5.6 Luna",
-    "Claude Fable 5",
-    "Claude Fable 5.1"
+    "Grok 4.6"
    ],
    "confidence": "Clear lead",
    "evidence": "Tests plus votes",
@@ -30577,14 +30577,14 @@
     ]
    ],
    "missing": [
-    "Grok 4.6",
     "Claude Opus 5",
     "GPT-6 Astra",
+    "GPT-5.6 Luna",
+    "Claude Fable 5.1",
+    "Claude Fable 5",
     "GPT-5.6 Terra",
     "GPT-5.6 Sol",
-    "GPT-5.6 Luna",
-    "Claude Fable 5",
-    "Claude Fable 5.1"
+    "Grok 4.6"
    ],
    "confidence": "Clear lead",
    "evidence": "Task tests",
@@ -30869,12 +30869,12 @@
    ],
    "missing": [
     "Claude Opus 5",
-    "GPT-6 Astra",
     "GPT-5.6 Terra",
-    "Claude Fable 5.1",
-    "Grok 4.6",
     "GPT-5.6 Sol",
+    "Grok 4.6",
+    "GPT-6 Astra",
     "GPT-5.6 Luna",
+    "Claude Fable 5.1",
     "Claude Fable 5"
    ],
    "confidence": "Clear lead",
@@ -31474,6 +31474,15 @@
    "items": "7",
    "pr": "423",
    "notes": "terminal carried forward; scicode carried forward; tau carried forward; lcr carried forward; gap: g"
+  },
+  {
+   "agent": "Daily rebuild",
+   "date": "2027-01-01",
+   "time": "10:04",
+   "status": "partial",
+   "items": "0",
+   "pr": "424",
+   "notes": "numbers carried forward (--no-fetch)"
   },
   {
    "agent": "Benchmark Scout",
